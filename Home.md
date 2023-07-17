@@ -1,10 +1,3 @@
-mmatplotlib ?
-matplotlib은 pvthon 에서 가장 많이 사용되는 데이터시각화 (Data Visualization) 라이브러리 패키지.
-Line Plot. Bar chart. Pie chart. Histogram. Box Plot§
-다양한 차트와 스타일을 지원함 !
-내부에 있는 함수 쓰는 법을 외운다 ? No !
-https://matplotlib.org/
-
 ### Data Type: 데이터 타입에 따른 시각화 유형
 - 단일 변수 
 
