@@ -10,4 +10,8 @@
 - [4편. Seaborn 그래프 종류 총 정리(ft. Distribution plots)](https://coding-kindergarten.tistory.com/132)
 - Matplotlib [파이썬 코딩 무료 강의 (활용편5) 2:55:00~end](https://youtu.be/PjhlUzp_cU0)
 
+### more Libraries
+- [Mito & Aibro: The Two Best Python Libraries for Data Analysis and Model Training](https://medium.com/geekculture/mito-aibro-the-two-best-python-libraries-for-data-analysis-and-model-training-43dc432b176c)
+- [Top 5+ Data Visualization Dashboard Templates to Use For Free](https://medium.com/@marinatetzlaff/top-5-data-visualization-dashboard-templates-to-use-for-free-58902b8bf74b)
+
 
