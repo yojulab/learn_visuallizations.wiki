@@ -1,3 +1,10 @@
+### seaborn
+- offical : https://seaborn.pydata.org/
+- Matplot 라이브러리를 기반으로 **통계 전용 시각화**
+- Gallery : https://seaborn.pydata.org/examples/index.html
+### folium
+- offical : https://python-visualization.github.io/folium/
+
 ### more package visuallization
 - Mito : https://www.trymito.io/
 - Plotly : https://plotly.com/
