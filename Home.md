@@ -13,3 +13,6 @@
 |Y: 연속 / X : 연속||산점도 / 회귀 그래프 / 히트맵|
 |y: 연속 / X : 범주||막대 그래프 / 상자그림|
 |y: 연속 / X : 시간(순서)||선 그래프/ 포인트 그래프|
+
+### Parts of a Figure
+![https://matplotlib.org/stable/tutorials/introductory/quick_start.html](https://matplotlib.org/stable/_images/anatomy.png)
