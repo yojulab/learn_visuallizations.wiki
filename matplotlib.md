@@ -16,5 +16,6 @@ else :  # MAC
 from matplotlib import rcParams
 rcParams['axes.unicode_minus'] = False
 ```
+- https://matplotlib.org/cheatsheets/
 ![https://matplotlib.org/cheatsheets](https://matplotlib.org/cheatsheets/_images/cheatsheets-1.png)
 
